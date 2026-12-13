@@ -26,19 +26,19 @@
  
   <img src="https://img.shields.io/badge/-%E2%9E%9C-FF4B4B?style=for-the-badge" alt="→" />
   <a href="https://github.com/needyamin/spid3r_web">
-    <img src="https://img.shields.io/badge/04._WEB_FRAMEWORK-spid3r__web-10B981?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" />
+    <img src="https://img.shields.io/badge/04._WEB_FRAMEWORK-web-10B981?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" />
   </a>
   
   <img src="https://img.shields.io/badge/-%E2%9E%9C-FF4B4B?style=for-the-badge" alt="→" />
   <a href="https://github.com/needyamin/spid3r-studio">
-    <img src="https://img.shields.io/badge/05._APP_STUDIO-spid3r__studio-10B981?style=for-the-badge&amp;logo=figma&amp;logoColor=white" />
+    <img src="https://img.shields.io/badge/05._APP_STUDIO-studio-10B981?style=for-the-badge&amp;logo=figma&amp;logoColor=white" />
   </a>
 
   <img src="https://img.shields.io/badge/-%E2%9E%9C-FF4B4B?style=for-the-badge" alt="→" />
   <a href="https://github.com/spid3r-spkg/spid3r-spkg.github.io">
-    <img src="https://img.shields.io/badge/06._REGISTRY-SPID3R__SPKG-10B981?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
+    <img src="https://img.shields.io/badge/06._REGISTRY-SPKG-10B981?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
   </a>
-
+ <br>
 </p>
 
 
