@@ -20,9 +20,8 @@
   <a href="https://github.com/needyamin/spid3r-studio">
     <img src="https://img.shields.io/badge/03._APP_STUDIO-spid3r__studio-10B981?style=for-the-badge&amp;logo=figma&amp;logoColor=white" />
   </a>
-</p>
 
-<p>
+
 <a href="https://github.com/needyamin/ansnew-ide">
   <img src="https://img.shields.io/badge/04._CODE_EDITOR-ANSNEW_IDE-7C3AED?style=for-the-badge&amp;logo=sublimetext&amp;logoColor=white" alt="ANSNEW IDE" />
 </a>
