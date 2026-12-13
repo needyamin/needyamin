@@ -12,23 +12,27 @@
   <a href="https://github.com/needyamin/spid3r">
     <img src="https://img.shields.io/badge/01._LANGUAGE-spid3r-FF4B4B?style=for-the-badge&amp;logo=rust&amp;logoColor=white" />
   </a>
+
+  <img src="https://img.shields.io/badge/-%E2%9E%9C-FF4B4B?style=for-the-badge" alt="→" />
+ <a href="https://github.com/needyamin/ansnew-ide">
+  <img src="https://img.shields.io/badge/04._CODE_EDITOR-ANSNEW_IDE-7C3AED?style=for-the-badge&amp;logo=sublimetext&amp;logoColor=white" alt="ANSNEW IDE" />
+  </a>
+
+   <img src="https://img.shields.io/badge/-%E2%9E%9C-FF4B4B?style=for-the-badge" alt="→" />
+  <a href="https://github.com/needyamin/YamOS">
+    <img src="https://img.shields.io/badge/05._SERVER_OS-YamOS-10B981?style=for-the-badge&amp;logo=linux&amp;logoColor=white" />
+  </a>
+  
   <img src="https://img.shields.io/badge/-%E2%9E%9C-FF4B4B?style=for-the-badge" alt="→" />
   <a href="https://github.com/needyamin/spid3r_web">
     <img src="https://img.shields.io/badge/02._WEB_FRAMEWORK-spid3r__web-7C3AED?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" />
   </a>
+  
   <img src="https://img.shields.io/badge/-%E2%9E%9C-FF4B4B?style=for-the-badge" alt="→" />
   <a href="https://github.com/needyamin/spid3r-studio">
     <img src="https://img.shields.io/badge/03._APP_STUDIO-spid3r__studio-10B981?style=for-the-badge&amp;logo=figma&amp;logoColor=white" />
   </a>
 
-
-<a href="https://github.com/needyamin/ansnew-ide">
-  <img src="https://img.shields.io/badge/04._CODE_EDITOR-ANSNEW_IDE-7C3AED?style=for-the-badge&amp;logo=sublimetext&amp;logoColor=white" alt="ANSNEW IDE" />
-</a>
-  <img src="https://img.shields.io/badge/-%E2%9E%9C-FF4B4B?style=for-the-badge" alt="→" />
-  <a href="https://github.com/needyamin/YamOS">
-    <img src="https://img.shields.io/badge/05._SERVER_OS-YamOS-10B981?style=for-the-badge&amp;logo=linux&amp;logoColor=white" />
-  </a>
 </p>
 
 
