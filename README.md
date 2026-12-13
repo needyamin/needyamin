@@ -22,7 +22,9 @@
   <a href="https://github.com/needyamin/YamOS">
     <img src="https://img.shields.io/badge/05._SERVER_OS-YamOS-10B981?style=for-the-badge&amp;logo=linux&amp;logoColor=white" />
   </a>
-  
+
+ <br>
+ 
   <img src="https://img.shields.io/badge/-%E2%9E%9C-FF4B4B?style=for-the-badge" alt="→" />
   <a href="https://github.com/needyamin/spid3r_web">
     <img src="https://img.shields.io/badge/02._WEB_FRAMEWORK-spid3r__web-7C3AED?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" />
