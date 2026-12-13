@@ -24,7 +24,7 @@
 
   <img src="https://img.shields.io/badge/⟶-FF4B4B?style=for-the-badge&logoColor=white" />
   <a href="https://github.com/needyamin/ansnew-ide">
-    <img src="https://img.shields.io/badge/3._TEXT_EDITOR-ANSNEW__IDE-7C3AED?style=for-the-badge&logo=fastapi&logoColor=white" />
+    <img src="https://img.shields.io/badge/3._CODE_EDITOR-ANSNEW__IDE-7C3AED?style=for-the-badge&logo=fastapi&logoColor=white" />
   </a>
 
    <img src="https://img.shields.io/badge/⟶-FF4B4B?style=for-the-badge&logoColor=white" />
