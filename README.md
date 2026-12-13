@@ -11,15 +11,20 @@
   <a href="https://github.com/needyamin/spid3r">
     <img src="https://img.shields.io/badge/1._Language-spid3r-FF4B4B?style=for-the-badge&logo=rust&logoColor=white" />
   </a>
+  
   <img src="https://img.shields.io/badge/⟶-FF4B4B?style=for-the-badge&logoColor=white" />
   <a href="https://github.com/needyamin/spid3r_web">
     <img src="https://img.shields.io/badge/2._Web_Framework-spid3r__web-7C3AED?style=for-the-badge&logo=fastapi&logoColor=white" />
   </a>
 
   <img src="https://img.shields.io/badge/⟶-FF4B4B?style=for-the-badge&logoColor=white" />
+  <a href="https://github.com/needyamin/ansnew-ide">
+    <img src="https://img.shields.io/badge/3._IDE-ANSNEW__IDE-7C3AED?style=for-the-badge&logo=fastapi&logoColor=white" />
+  </a>
   
+  <img src="https://img.shields.io/badge/⟶-FF4B4B?style=for-the-badge&logoColor=white" />
   <a href="https://github.com/needyamin/spid3r-studio">
-    <img src="https://img.shields.io/badge/3._App_Studio-spid3r__studio-10B981?style=for-the-badge&logo=shopify&logoColor=white" />
+    <img src="https://img.shields.io/badge/4._App_Studio-spid3r__studio-10B981?style=for-the-badge&logo=shopify&logoColor=white" />
   </a>
 
   
