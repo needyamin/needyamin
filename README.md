@@ -2,9 +2,9 @@
 
 **Software Engineer | DevOps & Cloud Engineer | Scientific Data Analyst**  ·  Dhaka, Bangladesh
 
-*I turn ideas into fast, reliable software from custom compilers and kernels to production web platforms.*
+*I build software systems from the ground up from programming languages and operating systems to developer tools and full-stack platforms.*
 
-*My complete software stack built from scratch: Custom language ➔ MVC web framework ➔ App Studio.*
+*My independent technology ecosystem: Spid3r Language → YamOS → Spid3r Web → ANSNEW IDE → Spid3r Studio → SPKG Registry.*
 
 
 <p>
