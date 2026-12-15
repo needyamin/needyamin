@@ -2,9 +2,9 @@
 
 **Software Engineer | DevOps & Cloud Engineer | Scientific Data Analyst**  ·  Dhaka, Bangladesh
 
-*I build software systems from the ground up from programming languages and operating systems to developer tools and full-stack platforms.*
+*I build software from the ground up, from programming languages and operating systems to developer tools and platforms.*
 
-*My independent technology ecosystem: Spid3r Language → YamOS → Spid3r Web → ANSNEW IDE → Spid3r Studio → SPKG Registry.*
+*My ecosystem: Spid3r → YamOS → Web → IDE → Studio → SPKG.*
 
 
 <p>
