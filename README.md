@@ -4,8 +4,6 @@
 
 *I build software from the ground up, from programming languages and operating systems to developer tools and platforms.*
 
-*My ecosystem: Spid3r → YamOS → Web → IDE → Studio → SPKG.*
-
 
 <p>
   <a href="https://github.com/needyamin/spid3r">
