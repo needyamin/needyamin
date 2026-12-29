@@ -7,27 +7,39 @@
 
 <p>
   <a href="https://github.com/needyamin/spid3r">
-    <img src="https://img.shields.io/badge/01._LANGUAGE-spid3r-10B981?style=for-the-badge&amp;logo=rust&amp;logoColor=white" />
+    <img src="https://img.shields.io/badge/01._LANGUAGE-spid3r-10B981?style=for-the-badge&amp;logo=rust&amp;logoColor=white" alt="01. Language - spid3r" />
   </a>
 
   <img src="https://img.shields.io/badge/-%E2%9E%9C-FF4B4B?style=for-the-badge" alt="→" />
+
   <a href="https://github.com/needyamin/YamOS">
-    <img src="https://img.shields.io/badge/02._SERVER_OS-YamOS-10B981?style=for-the-badge&amp;logo=linux&amp;logoColor=white" />
+    <img src="https://img.shields.io/badge/02._SERVER_OS-YamOS-10B981?style=for-the-badge&amp;logo=linux&amp;logoColor=white" alt="02. Server OS - YamOS" />
   </a>
 
   <img src="https://img.shields.io/badge/-%E2%9E%9C-FF4B4B?style=for-the-badge" alt="→" />
- <a href="https://github.com/needyamin/ansnew-ide">
-  <img src="https://img.shields.io/badge/03._CODE_EDITOR-ANSNEW_IDE-10B981?style=for-the-badge&amp;logo=sublimetext&amp;logoColor=white" alt="ANSNEW IDE" />
+
+  <a href="https://github.com/needyamin/ansnew-ide">
+    <img src="https://img.shields.io/badge/03._CODE_EDITOR-ANSNEW_IDE-10B981?style=for-the-badge&amp;logo=sublimetext&amp;logoColor=white" alt="03. Code Editor - ANSNEW IDE" />
   </a>
- 
+
   <img src="https://img.shields.io/badge/-%E2%9E%9C-FF4B4B?style=for-the-badge" alt="→" />
-   <a href="https://github.com/needyamin/ysbase">
-    <img src="https://img.shields.io/badge/04._DATABASE-YSBASE-10B981?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="04. Database - YSBASE" />
+
+  <a href="https://github.com/needyamin/ysbase">
+    <img src="https://img.shields.io/badge/04._DATABASE-YSBASE-10B981?style=for-the-badge" alt="04. Database - YSBASE" />
   </a>
 
+  <img src="https://img.shields.io/badge/-%E2%9E%9C-FF4B4B?style=for-the-badge" alt="→" />
 
+  <a href="https://github.com/needyamin/YConnect">
+    <img src="https://img.shields.io/badge/05._CONNECTIVITY-YConnect-10B981?style=for-the-badge" alt="05. Connectivity - YConnect" />
+  </a>
+
+  <img src="https://img.shields.io/badge/-%E2%9E%9C-FF4B4B?style=for-the-badge" alt="→" />
+
+  <a href="https://github.com/needyamin/spid3r_web">
+    <img src="https://img.shields.io/badge/06._WEB_INTERFACE-spid3r__web-10B981?style=for-the-badge" alt="06. Web Interface - spid3r_web" />
+  </a>
 </p>
-
 
 
 ## About Me
