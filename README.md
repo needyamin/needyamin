@@ -12,12 +12,17 @@
 
   <img src="https://img.shields.io/badge/-%E2%9E%9C-FF4B4B?style=for-the-badge" alt="→" />
   <a href="https://github.com/needyamin/YamOS">
-    <img src="https://img.shields.io/badge/03._SERVER_OS-YamOS-10B981?style=for-the-badge&amp;logo=linux&amp;logoColor=white" />
+    <img src="https://img.shields.io/badge/02._SERVER_OS-YamOS-10B981?style=for-the-badge&amp;logo=linux&amp;logoColor=white" />
   </a>
 
   <img src="https://img.shields.io/badge/-%E2%9E%9C-FF4B4B?style=for-the-badge" alt="→" />
  <a href="https://github.com/needyamin/ansnew-ide">
-  <img src="https://img.shields.io/badge/02._CODE_EDITOR-ANSNEW_IDE-10B981?style=for-the-badge&amp;logo=sublimetext&amp;logoColor=white" alt="ANSNEW IDE" />
+  <img src="https://img.shields.io/badge/03._CODE_EDITOR-ANSNEW_IDE-10B981?style=for-the-badge&amp;logo=sublimetext&amp;logoColor=white" alt="ANSNEW IDE" />
+  </a>
+ 
+  <img src="https://img.shields.io/badge/-%E2%9E%9C-FF4B4B?style=for-the-badge" alt="→" />
+   <a href="https://github.com/needyamin/ysbase">
+    <img src="https://img.shields.io/badge/04._DATABASE-YSBASE-10B981?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="04. Database - YSBASE" />
   </a>
 
 
